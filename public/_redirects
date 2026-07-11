@@ -1,0 +1,4 @@
+# Canonical domain: mykonosshoreexcursions.com (plural)
+https://www.mykonosshoreexcursions.com/* https://mykonosshoreexcursions.com/:splat 301
+http://mykonosshoreexcursions.com/* https://mykonosshoreexcursions.com/:splat 301
+http://www.mykonosshoreexcursions.com/* https://mykonosshoreexcursions.com/:splat 301

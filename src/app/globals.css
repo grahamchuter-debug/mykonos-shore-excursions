@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Cycladic white / deep Aegean navy — luminous Mykonos.
+     Kept under coastal-* token names so utility classes stay stable. */
+  --color-coastal-50: #f4f7fa;
+  --color-coastal-100: #e4ecf4;
+  --color-coastal-200: #c5d5e6;
+  --color-coastal-300: #96b4d0;
+  --color-coastal-400: #628fba;
+  --color-coastal-500: #3f6f9e;
+  --color-coastal-600: #2f5f86;
+  --color-coastal-700: #274d6c;
+  --color-coastal-800: #1f3d56;
+  --color-coastal-900: #172f42;
+  /* Weathered stone and sand */
+  --color-sandstone-300: #ebe4d8;
+  --color-sandstone-400: #d4c7b0;
+  --color-sandstone-500: #b8a58a;
+  /* Soft charcoal stone */
+  --color-forest-50: #f3f3f2;
+  --color-forest-100: #e4e3e0;
+  --color-forest-600: #5c5854;
+  --color-forest-700: #45423f;
+  --color-forest-800: #322f2d;
+  /* Bougainvillea pink — sparingly, secondary only */
+  --color-maple-400: #c98a9a;
+  --color-maple-500: #a86478;
+  --color-maple-600: #8a4d60;
+  /* Faded sky blue — primary accent */
+  --color-autumn-300: #9ec0dc;
+  --color-autumn-400: #6f9fc4;
+  --color-tile-500: #3f6f9e;
+  --color-tile-600: #2f5f86;
+
+  /* Destination palette aliases */
+  --color-volcanic-50: #faf9f7;
+  --color-volcanic-100: #f0ede8;
+  --color-volcanic-500: #6a6560;
+  --color-volcanic-700: #3a3633;
+  --color-volcanic-800: #272422;
+  --color-volcanic-900: #1a1816;
+  --color-ionian-50: var(--color-coastal-50);
+  --color-ionian-100: var(--color-coastal-100);
+  --color-ionian-200: var(--color-coastal-200);
+  --color-ionian-400: var(--color-coastal-400);
+  --color-ionian-500: var(--color-coastal-500);
+  --color-ionian-600: var(--color-coastal-600);
+  --color-ionian-700: var(--color-coastal-700);
+  --color-ionian-800: var(--color-coastal-800);
+  --color-ionian-900: var(--color-coastal-900);
+  --color-citrus-300: var(--color-autumn-300);
+  --color-citrus-400: var(--color-autumn-400);
+  --color-citrus-500: var(--color-tile-500);
+  --color-citrus-600: var(--color-tile-600);
+  --color-citrus-700: #264d6e;
+  --color-aegean-300: var(--color-autumn-300);
+  --color-aegean-400: var(--color-autumn-400);
+  --color-aegean-500: var(--color-tile-500);
+  --color-aegean-600: var(--color-tile-600);
+  --color-limestone-50: #fcfbf9;
+  --color-limestone-100: #f5f2ec;
+  --color-limestone-200: #e8e2d6;
+  --color-limestone-300: #d5ccba;
+  --font-sans: var(--font-source-sans);
+  --font-display: var(--font-fraunces);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-limestone-50 text-volcanic-800 antialiased;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-image:
+    radial-gradient(ellipse at 0% 0%, rgba(23, 47, 66, 0.04) 0%, transparent 45%),
+    radial-gradient(ellipse at 100% 18%, rgba(63, 111, 158, 0.05) 0%, transparent 42%),
+    radial-gradient(ellipse at 50% 100%, rgba(184, 165, 138, 0.05) 0%, transparent 40%);
+}
+
+h1, h2, h3, h4 { font-family: var(--font-display), Georgia, serif; }
+
+.section-padding { @apply px-4 py-16 sm:px-6 lg:px-8 lg:py-20; }
+.container-wide { @apply mx-auto max-w-7xl; }
+.section-eyebrow { @apply text-sm font-medium tracking-wide text-coastal-600 uppercase; letter-spacing: 0.08em; }
+.section-title { @apply font-display text-3xl font-semibold leading-tight text-volcanic-900 sm:text-4xl; }
+.section-subtitle { @apply mt-4 max-w-2xl text-base leading-relaxed text-volcanic-500 sm:text-lg; }
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-coastal-800 px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-coastal-900 focus:outline-none focus:ring-2 focus:ring-coastal-500 focus:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-coastal-200 bg-white px-6 py-3.5 text-sm font-semibold text-coastal-800 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-coastal-300 hover:bg-coastal-50 focus:outline-none focus:ring-2 focus:ring-coastal-500 focus:ring-offset-2;
+}
+
+.btn-accent {
+  @apply inline-flex items-center justify-center rounded-xl bg-tile-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-tile-600 focus:outline-none focus:ring-2 focus:ring-tile-500 focus:ring-offset-2;
+}
+
+.nav-card {
+  @apply relative block overflow-hidden rounded-2xl border border-gray-200/90 bg-white p-5 text-volcanic-900 shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg sm:p-6;
+}
+
+.nav-card::before {
+  content: "";
+  @apply pointer-events-none absolute inset-x-0 top-0 z-0 h-1;
+  background: linear-gradient(90deg, #172f42 0%, #3f6f9e 55%, #a86478 100%);
+}
+
+.nav-card > * { @apply relative z-[1]; }
+
+.card-editorial {
+  @apply overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-md transition-all duration-300 hover:shadow-lg;
+}
+
+.card-feature {
+  @apply rounded-2xl border border-coastal-100 bg-gradient-to-br from-coastal-50/60 to-white p-6 sm:p-8;
+}
+
+.home-hero {
+  @apply relative overflow-hidden text-white pt-14 pb-16 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24;
+  min-height: 78vh;
+  display: flex;
+  align-items: flex-end;
+}
+
+.home-hero-heading {
+  @apply font-display text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl;
+  text-shadow: 0 2px 24px rgba(15, 30, 45, 0.35);
+}
+
+.hero-overlay {
+  @apply absolute inset-0;
+  background:
+    linear-gradient(180deg, rgba(15, 30, 45, 0.25) 0%, rgba(15, 30, 45, 0.55) 55%, rgba(15, 30, 45, 0.78) 100%),
+    linear-gradient(90deg, rgba(15, 30, 45, 0.45) 0%, transparent 55%);
+}
+
+.pill {
+  @apply inline-flex items-center rounded-full border border-coastal-200 bg-white/80 px-3 py-1 text-xs font-medium text-coastal-800;
+}
+
+.badge-editors-choice {
+  @apply inline-flex items-center gap-1.5 rounded-full bg-coastal-800 px-3 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-white;
+}
+
+.badge-secondary {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-coastal-200 bg-coastal-50 px-3 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.06em] text-coastal-800;
+}
+
+.badge-signature {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-coastal-300 bg-white px-3 py-1 text-[0.7rem] font-semibold uppercase tracking-[0.06em] text-coastal-800;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up { animation: fade-up 0.7s ease-out both; }
+.animate-fade-up-delay { animation: fade-up 0.7s ease-out 0.12s both; }
+.animate-fade-up-delay-2 { animation: fade-up 0.7s ease-out 0.24s both; }
+
+:focus-visible {
+  outline: 2px solid var(--color-coastal-500);
+  outline-offset: 2px;
+}
+
+.prose-guide p { @apply mb-4 leading-relaxed text-volcanic-700; }
+.prose-guide ul { @apply mb-4 list-disc space-y-2 pl-5 text-volcanic-700; }
