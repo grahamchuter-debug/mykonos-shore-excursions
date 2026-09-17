@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-09-17T21:09:16.942Z",
+  "wave": "wave-1a",
+  "port": "mykonos",
+  "displayName": "Mykonos",
+  "portIdentityNote": "Tender/berth may vary — do not fabricate pier",
+  "minPublishRows": 15,
+  "counts": {
+    "2026": 264,
+    "2027": 523,
+    "2028_discovery": 159,
+    "2028_published": 17,
+    "public_total": 795
+  },
+  "partial2026": true,
+  "filter2028": {
+    "decision": "PUBLISH",
+    "reason": "validated 17 >= MIN_PUBLISH_ROWS 15 — publish validated only; held 142 restricted/unvalidated",
+    "validatedCount": 17
+  },
+  "timeCompleteness": {
+    "2026": {
+      "total": 264,
+      "arrival": 252,
+      "departure": 222,
+      "both": 222,
+      "neither": 12,
+      "pctBoth": 84.1
+    },
+    "2027": {
+      "total": 523,
+      "arrival": 512,
+      "departure": 450,
+      "both": 450,
+      "neither": 11,
+      "pctBoth": 86
+    },
+    "2028": {
+      "total": 17,
+      "arrival": 17,
+      "departure": 14,
+      "both": 14,
+      "neither": 0,
+      "pctBoth": 82.4
+    }
+  },
+  "berthPolicy": "unknown — no generic terminals",
+  "placeholderPurged": true
+}

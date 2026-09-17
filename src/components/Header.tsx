@@ -9,6 +9,7 @@ const navItems = [
   { href: "/shore-excursions", label: "Excursions" },
   { href: "/compare-mykonos-shore-excursions", label: "Compare" },
   { href: "/port-guide", label: "Port Guide" },
+  { href: "/ship-schedules", label: "Schedules" },
   { href: "/cruise-planner", label: "Planner" },
   { href: "/best-mykonos-shore-excursions", label: "Guides" },
 ];

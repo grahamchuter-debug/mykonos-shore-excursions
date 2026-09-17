@@ -12,6 +12,7 @@ const explore = [
 
 const plan = [
   { href: "/port-guide", label: "Port guide" },
+  { href: "/ship-schedules/mykonos", label: "Ship schedules" },
   { href: "/cruise-planner", label: "Cruise planner" },
   { href: "/mykonos-cruise-port", label: "Mykonos cruise port" },
   { href: "/mykonos-tender-port-guide", label: "Tender port guide" },
